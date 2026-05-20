@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Explore - News App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#bfc2ff",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c6c5d5",
+                        "secondary": "#516169",
+                        "on-primary-fixed": "#00006e",
+                        "on-tertiary-fixed": "#141d23",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#bfc8d0",
+                        "primary": "#00003c",
+                        "on-background": "#1a1c1c",
+                        "secondary-fixed-dim": "#b9c9d3",
+                        "inverse-surface": "#2f3131",
+                        "inverse-on-surface": "#f1f1f1",
+                        "outline": "#767684",
+                        "on-secondary-fixed-variant": "#3a4951",
+                        "surface-container": "#eeeeee",
+                        "error": "#ba1a1a",
+                        "tertiary": "#050c12",
+                        "tertiary-fixed": "#dbe4ed",
+                        "secondary-fixed": "#d5e5ef",
+                        "surface-tint": "#4b53bc",
+                        "surface": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#818a93",
+                        "background": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#0e1d25",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "secondary-container": "#d2e2ec",
+                        "on-primary-container": "#777eea",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "surface-container-low": "#f3f3f3",
+                        "tertiary-container": "#1a232a",
+                        "on-primary-fixed-variant": "#3239a3",
+                        "primary-fixed": "#e0e0ff",
+                        "primary-fixed-dim": "#bfc2ff",
+                        "on-secondary-container": "#55656d",
+                        "surface-bright": "#f9f9f9",
+                        "primary-container": "#000080",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#3f484f",
+                        "on-surface-variant": "#464653",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-high": "#e8e8e8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "40px",
+                        "sm": "12px",
+                        "xs": "8px",
+                        "lg": "24px",
+                        "base": "4px",
+                        "md": "16px",
+                        "margin-mobile": "20px",
+                        "gutter-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Work Sans"],
+                        "headline-md": ["Work Sans"],
+                        "body-ui": ["Work Sans"],
+                        "display-lg": ["Work Sans"],
+                        "body-reading": ["Work Sans"],
+                        "headline-sm": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-ui": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-reading": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface font-body-ui antialiased min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-slate-950 font-['Work_Sans'] text-lg font-semibold tracking-tight fixed w-full top-0 z-50 flat no shadows transition-colors duration-200 ease-in-out flex justify-between items-center px-5 h-16 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
+<div class="flex items-center gap-sm cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-900 rounded-full p-1">
+<div class="w-8 h-8 rounded-full bg-surface-variant overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-xl" data-icon="person">person</span>
+</div>
+</div>
+<h1 class="text-blue-900 dark:text-blue-100 text-xl font-bold font-headline-md">Explore</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors duration-200 ease-in-out">
+<span class="material-symbols-outlined text-blue-900 dark:text-blue-100" data-icon="settings">settings</span>
+</button>
+</header>
+<main class="pt-24 px-margin-mobile">
+<!-- Search Bar Component -->
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="search">search</span>
+<input class="w-full bg-surface-container-lowest border border-surface-variant rounded-lg py-3 pl-12 pr-12 text-body-ui font-body-ui text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary-container transition-colors duration-200 shadow-sm" placeholder="Search news, topics..." type="text"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-primary-container transition-colors duration-200 focus:outline-none">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+</div>
+<!-- Section 1: Popular Categories -->
+<section class="mt-xl">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-md">Popular Categories</h2>
+<div class="flex flex-wrap gap-sm">
+<!-- Active Chip -->
+<button class="bg-primary-container text-on-primary font-label-sm text-label-sm px-4 py-2 rounded-full transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-container">
+                    Technology
+                </button>
+<!-- Inactive Chips -->
+<button class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-4 py-2 rounded-full transition-colors duration-200 hover:bg-surface-variant focus:outline-none">
+                    AI
+                </button>
+<button class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-4 py-2 rounded-full transition-colors duration-200 hover:bg-surface-variant focus:outline-none">
+                    Sports
+                </button>
+<button class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-4 py-2 rounded-full transition-colors duration-200 hover:bg-surface-variant focus:outline-none">
+                    Business
+                </button>
+<button class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-4 py-2 rounded-full transition-colors duration-200 hover:bg-surface-variant focus:outline-none">
+                    Finance
+                </button>
+<button class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-4 py-2 rounded-full transition-colors duration-200 hover:bg-surface-variant focus:outline-none">
+                    Health
+                </button>
+<button class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-4 py-2 rounded-full transition-colors duration-200 hover:bg-surface-variant focus:outline-none">
+                    Science
+                </button>
+</div>
+</section>
+<!-- Section 2: Trending Now -->
+<section class="mt-xl">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-md">Trending Now</h2>
+<div class="flex flex-col border-t border-surface-variant">
+<a class="flex items-center gap-md py-md border-b border-surface-variant hover:bg-surface-container-low transition-colors duration-200 group" href="#">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center group-hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="trending_up">trending_up</span>
+</div>
+<span class="font-body-ui text-body-ui text-on-surface font-medium flex-1">#ClimateAction</span>
+<span class="material-symbols-outlined text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity text-sm" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center gap-md py-md border-b border-surface-variant hover:bg-surface-container-low transition-colors duration-200 group" href="#">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center group-hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="trending_up">trending_up</span>
+</div>
+<span class="font-body-ui text-body-ui text-on-surface font-medium flex-1">#MarsMission</span>
+<span class="material-symbols-outlined text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity text-sm" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center gap-md py-md border-b border-surface-variant hover:bg-surface-container-low transition-colors duration-200 group" href="#">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center group-hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="trending_up">trending_up</span>
+</div>
+<span class="font-body-ui text-body-ui text-on-surface font-medium flex-1">#GlobalEconomy</span>
+<span class="material-symbols-outlined text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity text-sm" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center gap-md py-md border-b border-surface-variant hover:bg-surface-container-low transition-colors duration-200 group" href="#">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center group-hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="trending_up">trending_up</span>
+</div>
+<span class="font-body-ui text-body-ui text-on-surface font-medium flex-1">#TechTrends</span>
+<span class="material-symbols-outlined text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity text-sm" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-white dark:bg-slate-950 font-['Work_Sans'] text-[10px] font-medium uppercase tracking-widest text-blue-900 dark:text-blue-50 shadow-[0_-4px_20px_rgba(0,0,0,0.04)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-5 pb-safe h-16 md:hidden">
+<!-- Home (Inactive) -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-800 dark:hover:text-blue-200 scale-95 active:scale-90 transition-transform duration-150 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="home">home</span>
+<span>Home</span>
+</a>
+<!-- Explore (Active) -->
+<a class="flex flex-col items-center justify-center text-blue-900 dark:text-blue-100 font-bold hover:text-blue-800 dark:hover:text-blue-200 scale-95 active:scale-90 transition-transform duration-150 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="search" data-weight="fill" style="font-variation-settings: 'FILL' 1;">search</span>
+<span>Explore</span>
+</a>
+<!-- Saved (Inactive) -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-800 dark:hover:text-blue-200 scale-95 active:scale-90 transition-transform duration-150 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="bookmark">bookmark</span>
+<span>Saved</span>
+</a>
+<!-- Profile (Inactive) -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-800 dark:hover:text-blue-200 scale-95 active:scale-90 transition-transform duration-150 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="person">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

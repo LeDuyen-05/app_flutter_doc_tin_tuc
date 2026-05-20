@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Minimalist Blog - Article Reading</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#000080",
+                        "on-tertiary-fixed": "#141d23",
+                        "surface-container": "#eeeeee",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#00006e",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#1a232a",
+                        "outline": "#767684",
+                        "on-secondary-container": "#55656d",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary": "#00003c",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "on-primary-fixed-variant": "#3239a3",
+                        "secondary-container": "#d2e2ec",
+                        "on-background": "#1a1c1c",
+                        "secondary-fixed": "#d5e5ef",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#3f484f",
+                        "tertiary-fixed": "#dbe4ed",
+                        "on-tertiary-container": "#818a93",
+                        "primary-fixed-dim": "#bfc2ff",
+                        "surface": "#f9f9f9",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#516169",
+                        "surface-tint": "#4b53bc",
+                        "inverse-surface": "#2f3131",
+                        "outline-variant": "#c6c5d5",
+                        "on-primary-container": "#777eea",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary-fixed": "#0e1d25",
+                        "secondary-fixed-dim": "#b9c9d3",
+                        "surface-variant": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "inverse-on-surface": "#f1f1f1",
+                        "tertiary-fixed-dim": "#bfc8d0",
+                        "on-surface-variant": "#464653",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e0e0ff",
+                        "on-secondary-fixed-variant": "#3a4951",
+                        "on-error": "#ffffff",
+                        "tertiary": "#050c12",
+                        "surface-dim": "#dadada",
+                        "inverse-primary": "#bfc2ff",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "margin-mobile": "20px",
+                        "xs": "8px",
+                        "lg": "24px",
+                        "xl": "40px",
+                        "gutter-mobile": "16px",
+                        "sm": "12px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Work Sans"],
+                        "headline-md": ["Work Sans"],
+                        "display-lg": ["Work Sans"],
+                        "body-reading": ["Work Sans"],
+                        "body-ui": ["Work Sans"],
+                        "headline-sm": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display-lg": ["34px", {"lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-reading": ["18px", {"lineHeight": "30px", "fontWeight": "400"}],
+                        "body-ui": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #ffffff; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface antialiased flex flex-col min-h-screen">
+<!-- Reading Progress Bar -->
+<div class="fixed top-0 left-0 h-[2px] bg-primary-container z-[60] w-1/3"></div>
+<!-- TopAppBar -->
+<header class="bg-white/90 dark:bg-slate-950/90 backdrop-blur-md font-['Work_Sans'] font-medium text-slate-900 dark:text-slate-100 docked full-width top-0 border-b border-gray-100 dark:border-gray-800 flat no shadows fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 h-16">
+<button aria-label="Go back" class="hover:bg-gray-50 dark:hover:bg-slate-900 transition-colors p-2 -ml-2 rounded-full Active: opacity-70 duration-200">
+<span class="material-symbols-outlined text-blue-900 dark:text-blue-200" data-icon="arrow_back">arrow_back</span>
+</button>
+<span class="text-lg font-semibold tracking-tighter text-blue-900 dark:text-blue-50">Minimalist Blog</span>
+<button aria-label="More options" class="hover:bg-gray-50 dark:hover:bg-slate-900 transition-colors p-2 -mr-2 rounded-full Active: opacity-70 duration-200">
+<span class="material-symbols-outlined text-blue-900 dark:text-blue-200" data-icon="more_vert">more_vert</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-16 pb-32">
+<!-- Cover Image -->
+<div class="w-full h-72 md:h-96 relative">
+<img alt="Cover image" class="w-full h-full object-cover" data-alt="Minimalist workspace with a laptop, notebook, and a cup of coffee on a clean white desk, soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzf7Cw1aY2q2OeNLaXUAIoTLwt4dDWp2NubtQZZDIXhqinv1gLE0MMNW6dgI6h87nSq17IOUifVO2-PjbNC8tXF2D2HZb4nJ0mexanetJrhZWDqbzcRmlQXwS9GV-69c9ku1helTpeuP-k7n-WATe1K9gbYfCs6UENJS2Adj-z3EglNEplorWM9aMkc2ATlQwyLEam5uiU20hHq7sq3_1yEp4m-kWVvZW7XIpkjdMDLzTTblTodrHavxcD7xr8vX1wX1rwcJuyrzM"/>
+</div>
+<!-- Article Header -->
+<article class="px-margin-mobile pt-lg max-w-3xl mx-auto">
+<div class="mb-xl">
+<!-- Tags/Chips -->
+<div class="flex gap-2 mb-sm">
+<span class="bg-surface-container-highest text-on-surface px-3 py-1 rounded-full font-label-sm text-label-sm">Design</span>
+<span class="bg-surface-container-highest text-on-surface px-3 py-1 rounded-full font-label-sm text-label-sm">Focus</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-md">The Art of Digital Quietude: Designing for Deep Focus</h1>
+<div class="flex items-center gap-md text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<img alt="Author" class="w-8 h-8 rounded-full object-cover" data-alt="Portrait of a young professional woman with short hair, warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPr2ZXAsE069BXImUP691r55a3ONJIToeXYvdD4IMpJ5Kq8Xqkzjhjb9WVRCoc7-AXlGu8JF5ilASbUUaNGexMbC3uky7gYnIoYbVz-9kRyXLobPzCV4xn1ao4M1NjIQk50OJpSciG22a32Ppr8F1YDeM4rxtLX7N-v-VktbbQfNCyru0ZCIR-r5MuckXOFsSBxwsFoTEYFnLZ_1KO64tNI_1ik_PFX6nvRjwdmrKLVVncteafvGcjjExI2vcJ6JmT7pYwgcJzFb0"/>
+<span>Elena Rostova</span>
+</div>
+<span>•</span>
+<span>Oct 24, 2023</span>
+<span>•</span>
+<span>7 min read</span>
+</div>
+</div>
+<!-- Article Body -->
+<div class="font-body-reading text-body-reading text-on-surface space-y-lg">
+<p class="first-letter:text-5xl first-letter:font-bold first-letter:mr-3 first-letter:float-left">
+                    In an era where every pixel clamors for attention, the true luxury in digital product design is silence. We have moved from an economy of information to an economy of attention, and unfortunately, most interfaces are screaming.
+                </p>
+<p>
+                    Consider the daily landscape of a knowledge worker. Notifications slide in from the periphery, unread badges pulse with manufactured urgency, and infinite scrolls promise revelation just one more flick away. This is not an environment conducive to deep, meaningful work. It is an environment designed for shallow engagement.
+                </p>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-xl mb-sm">The Minimalist Imperative</h2>
+<p>
+                    Minimalism in UI design is often misunderstood as merely a stylistic choice—a preference for white space and stark typography. However, true minimalism is fundamentally a functional doctrine. It is the ruthless elimination of anything that does not directly support the user's primary intent.
+                </p>
+<p>
+                    When we design for digital quietude, we aren't just removing borders or softening shadows. We are actively deciding what deserves the user's cognitive load. If a piece of content is meant to be read, the interface surrounding it must disappear.
+                </p>
+<blockquote class="border-l-4 border-primary-container pl-lg my-xl italic font-headline-sm text-headline-sm text-on-surface-variant">
+                    "The best design is the one you don't notice. It facilitates the task without announcing its presence."
+                </blockquote>
+<p>
+                    To achieve this, we must reconsider our foundational design tokens. Color palettes should be constrained, reserving high saturation exclusively for primary actions. Typography must do the heavy lifting of hierarchy, utilizing weight and scale rather than lines and boxes to separate semantic units.
+                </p>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-xl mb-sm">Structuring for Comprehension</h2>
+<p>
+                    Reading on a screen is inherently more fatiguing than reading on paper. The glare, the proximity to other tasks, the physical posture—all contribute to cognitive friction. Our structural choices must mitigate this.
+                </p>
+<p>
+                    A fixed-margin fluid grid ensures that line lengths remain comfortable, ideally between 45 and 75 characters. Generous line heights (leading) give the eye space to rest and track back to the beginning of the next line seamlessly.
+                </p>
+</div>
+</article>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-white dark:bg-slate-900 font-['Work_Sans'] text-xs uppercase tracking-widest rounded-full border border-gray-100 dark:border-slate-800 shadow-[0px_4px_20px_rgba(0,0,0,0.04)] fixed bottom-8 left-1/2 -translate-x-1/2 w-auto min-w-[280px] z-50 flex justify-around items-center px-6 py-3 gap-8">
+<button aria-label="favorite" class="text-slate-400 dark:text-slate-500 hover:text-blue-900 dark:hover:text-blue-300 transition-transform flex flex-col items-center Active: scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button aria-label="chat_bubble" class="text-slate-400 dark:text-slate-500 hover:text-blue-900 dark:hover:text-blue-300 transition-transform flex flex-col items-center Active: scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</button>
+<button aria-label="share" class="text-slate-400 dark:text-slate-500 hover:text-blue-900 dark:hover:text-blue-300 transition-transform flex flex-col items-center Active: scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+<button aria-label="format_size" class="text-blue-900 dark:text-blue-400 scale-110 hover:text-blue-900 dark:hover:text-blue-300 transition-transform flex flex-col items-center Active: scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="format_size">format_size</span>
+</button>
+</nav>
+</body></html>

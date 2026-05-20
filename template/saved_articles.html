@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saved - The Narrative</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f9f9f9",
+                        "primary": "#00003c",
+                        "on-tertiary-fixed": "#141d23",
+                        "on-secondary-fixed-variant": "#3a4951",
+                        "outline-variant": "#c6c5d5",
+                        "surface-tint": "#4b53bc",
+                        "on-primary-container": "#777eea",
+                        "tertiary-fixed": "#dbe4ed",
+                        "tertiary-fixed-dim": "#bfc8d0",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#d2e2ec",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#eeeeee",
+                        "secondary": "#516169",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#1a232a",
+                        "on-primary-fixed": "#00006e",
+                        "primary-fixed": "#e0e0ff",
+                        "on-background": "#1a1c1c",
+                        "outline": "#767684",
+                        "tertiary": "#050c12",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container-low": "#f3f3f3",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#b9c9d3",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#bfc2ff",
+                        "primary-container": "#000080",
+                        "inverse-primary": "#bfc2ff",
+                        "on-tertiary-container": "#818a93",
+                        "on-surface-variant": "#464653",
+                        "inverse-surface": "#2f3131",
+                        "on-tertiary-fixed-variant": "#3f484f",
+                        "on-surface": "#1a1c1c",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary-fixed": "#0e1d25",
+                        "secondary-fixed": "#d5e5ef",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f9f9f9",
+                        "surface-dim": "#dadada",
+                        "on-secondary-container": "#55656d",
+                        "on-primary-fixed-variant": "#3239a3",
+                        "surface-variant": "#e2e2e2",
+                        "surface-container-highest": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "40px",
+                        "margin-mobile": "20px",
+                        "gutter-mobile": "16px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "base": "4px",
+                        "xs": "8px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "body-reading": ["Work Sans"],
+                        "label-sm": ["Work Sans"],
+                        "display-lg": ["Work Sans"],
+                        "headline-md": ["Work Sans"],
+                        "body-ui": ["Work Sans"],
+                        "headline-sm": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "body-reading": ["18px", {"lineHeight": "30px", "fontWeight": "400"}],
+                        "label-sm": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "display-lg": ["34px", {"lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-ui": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface antialiased pb-24 md:pb-0 pt-16">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800 font-work-sans font-medium tracking-tight">
+<button class="text-navy-900 dark:text-slate-50 hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors Active: opacity-70 duration-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-xl font-bold text-[#000080] dark:text-blue-400">Saved</h1>
+<button class="text-navy-900 dark:text-slate-50 hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors Active: opacity-70 duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-screen-md mx-auto px-margin-mobile mt-lg">
+<!-- Segmented Tabs -->
+<div class="flex gap-4 border-b border-surface-variant mb-lg">
+<button class="pb-sm border-b-2 border-primary-container text-primary-container font-label-sm text-label-sm">Bookmarks</button>
+<button class="pb-sm border-b-2 border-transparent text-on-surface-variant font-label-sm text-label-sm hover:text-primary-container transition-colors">Downloaded</button>
+</div>
+<!-- Article List -->
+<div class="flex flex-col gap-md">
+<!-- Card 1 -->
+<article class="flex items-center gap-md p-md bg-surface rounded-lg border border-surface-variant">
+<div class="w-24 h-24 shrink-0 rounded bg-surface-container-high overflow-hidden">
+<img alt="Data visualization dashboard showing graphs and charts" class="w-full h-full object-cover" data-alt="Close up of a complex data visualization dashboard on a dark computer screen with glowing blue and green charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwBqrILcrshIGrRWXZlQFUkQrG4ww2TX12Ol0UK9fPi404K6YMzJdJQE_7BBKEyYPiy7sP2jruIY_fJXVSyLq7vVK1GhDGaX_Ee5EpBGWTqcrk9_sW3Q0_YzFetTmCyPdi575UPrZcKGO7kSdeasNNzUWznEqSSzWthI8eQQg0WUt63dkJID8gKeL5Dyyl-CtZny2kFa9iLeFVY5AT-6ht28CFjMh1j-HadZFyzj2o0SX3A9sdaXJs8dS2q4_Z_VA3djRdS2fqfPM"/>
+</div>
+<div class="flex-1 min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-xs line-clamp-2">The Future of AI in Financial Markets and Algorithmic Trading</h2>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>Tech Insider</span>
+<span>•</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container" data-weight="fill" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+</div>
+</div>
+<button aria-label="Delete saved article" class="shrink-0 p-xs text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</article>
+<!-- Card 2 -->
+<article class="flex items-center gap-md p-md bg-surface rounded-lg border border-surface-variant">
+<div class="w-24 h-24 shrink-0 rounded bg-surface-container-high overflow-hidden">
+<img alt="Modern minimalist architectural structure" class="w-full h-full object-cover" data-alt="Low angle view of a brutalist concrete building against a clear blue sky, minimalist architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrDgt71lkUgDnQu4pbFRCroC0CfvOPTc77zVPg5pmwUp_yawtYmnuX3M0Tmi0-ivFuiccpxUp2dYNE5NLkh7aqsQS63t_gy8NZ1BlR_0XhghwoOsUnjrLgQrbj8jXUsfSz3l9Hj9aZhtj5qI-uUv85777NHkT5UJ8gENPN-jpmmi22t51qch3TWGY5muB-R4gKApsR6lg-6yZf5SP7TbQqxiiIrkPpthAJxUHQstnkW9pNUkHaVfvhHvy0t4vz14d5BeRZCnxfvZE"/>
+</div>
+<div class="flex-1 min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-xs line-clamp-2">Minimalist Architecture: The Return to Structural Honesty</h2>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>Design Quarterly</span>
+</div>
+</div>
+<button aria-label="Delete saved article" class="shrink-0 p-xs text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</article>
+<!-- Card 3 -->
+<article class="flex items-center gap-md p-md bg-surface rounded-lg border border-surface-variant">
+<div class="w-24 h-24 shrink-0 rounded bg-surface-container-high overflow-hidden">
+<img alt="Deforested land aerial view" class="w-full h-full object-cover" data-alt="Aerial shot of a heavily deforested area contrasting sharply with dense green rainforest, clear environmental damage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn06ZCBNhWozgcJyPdeek6QhCgZ-WAcWVdD1rQmOZfFpo49HtdmhQAoSxzX_ypB3jCIP8CI_blEMB0qYxP8koGfX_a9ijx4wrzlsCFH2eRx3rFtpy4Z6yboACbxQ_RBqngF96Ddx_ZAnYfYHJfIQX0lS-g07aYwUCsNzWAiqMLWMqiA74-G__IzO-uqOgyAXOWUz6N9kyIObRumowAENpiRpwCkUD4nEr4W86McioWg8rmbskEB6bwZgJ00enOUR1KgolyybtIEMs"/>
+</div>
+<div class="flex-1 min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-xs line-clamp-2">Global Climate Summit Concludes With Binding Agreements</h2>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>Global News</span>
+<span>•</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container" data-weight="fill" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+</div>
+</div>
+<button aria-label="Delete saved article" class="shrink-0 p-xs text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</article>
+<!-- Card 4 -->
+<article class="flex items-center gap-md p-md bg-surface rounded-lg border border-surface-variant">
+<div class="w-24 h-24 shrink-0 rounded bg-surface-container-high overflow-hidden">
+<img alt="Abstract cryptocurrency concept" class="w-full h-full object-cover" data-alt="Glowing gold bitcoin physical coin floating over a dark background with blue digital binary code overlay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_rjVf7yli4hjoWsl2Cs-x5A98wiibfhpvlCugcqTOYxjWZjsTZqoeUm5Tv5irlYaEKY71c5VioXyFoRSpAVj5wIeheXhaiWa4N9yDiFdWGgOMbMqYh2hGb0WibXxrEPdtxUgBuPboq1sMwK2pMf6QT68slCdb59yavPTF5MVkm4Y_f8BTQRs58JneT3m4w7D6bXQIUfMN74Cuez2UYcvOClzaQ3P2JR-8pXPMp8teZKtX5SI8DSdCfmd7JtbPbqSxL3TXqlSlVxI"/>
+</div>
+<div class="flex-1 min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-xs line-clamp-2">Understanding the Shift in Decentralized Finance Regulations</h2>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>Economy Today</span>
+</div>
+</div>
+<button aria-label="Delete saved article" class="shrink-0 p-xs text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</article>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-6 pb-safe bg-white dark:bg-slate-950 border-t border-slate-100 dark:border-slate-800 shadow-[0_-4px_20px_rgba(0,0,0,0.04)] font-work-sans text-[11px] font-semibold uppercase tracking-widest transition-all duration-300 ease-in-out">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-600 hover:text-[#000080] dark:hover:text-blue-300" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span>Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-600 hover:text-[#000080] dark:hover:text-blue-300" href="#">
+<span class="material-symbols-outlined mb-1">search</span>
+<span>Search</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center text-[#000080] dark:text-blue-400 font-bold hover:text-[#000080] dark:hover:text-blue-300" href="#">
+<span class="material-symbols-outlined mb-1" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+<span>Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-600 hover:text-[#000080] dark:hover:text-blue-300" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

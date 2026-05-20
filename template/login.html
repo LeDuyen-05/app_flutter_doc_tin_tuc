@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Journal - Log In</title>
+<!-- Google Fonts: Work Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#00003c",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#b9c9d3",
+                        "on-primary-fixed": "#00006e",
+                        "inverse-on-surface": "#f1f1f1",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#eeeeee",
+                        "inverse-surface": "#2f3131",
+                        "primary-container": "#000080",
+                        "on-secondary-container": "#55656d",
+                        "outline": "#767684",
+                        "secondary": "#516169",
+                        "primary-fixed-dim": "#bfc2ff",
+                        "on-primary-container": "#777eea",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary": "#050c12",
+                        "on-surface-variant": "#464653",
+                        "outline-variant": "#c6c5d5",
+                        "surface-bright": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#141d23",
+                        "tertiary-fixed": "#dbe4ed",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#3f484f",
+                        "on-secondary-fixed": "#0e1d25",
+                        "on-primary-fixed-variant": "#3239a3",
+                        "surface-tint": "#4b53bc",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary-container": "#818a93",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#d5e5ef",
+                        "surface-dim": "#dadada",
+                        "surface-variant": "#e2e2e2",
+                        "secondary-container": "#d2e2ec",
+                        "surface": "#f9f9f9",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#1a232a",
+                        "background": "#f9f9f9",
+                        "on-secondary-fixed-variant": "#3a4951",
+                        "tertiary-fixed-dim": "#bfc8d0",
+                        "on-background": "#1a1c1c",
+                        "inverse-primary": "#bfc2ff",
+                        "surface-container-low": "#f3f3f3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "margin-mobile": "20px",
+                        "xl": "40px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "base": "4px",
+                        "xs": "8px",
+                        "gutter-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Work Sans"],
+                        "label-sm": ["Work Sans"],
+                        "headline-sm": ["Work Sans"],
+                        "headline-md": ["Work Sans"],
+                        "body-ui": ["Work Sans"],
+                        "body-reading": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-ui": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-reading": ["18px", { "lineHeight": "30px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest min-h-screen flex flex-col items-center justify-center">
+<!-- Main Container -->
+<main class="w-full max-w-[400px] px-margin-mobile py-xl flex flex-col gap-xl">
+<!-- Header / Logo Area -->
+<header class="flex flex-col items-center justify-center text-center mt-xl">
+<h1 class="font-display-lg text-display-lg text-primary tracking-tighter">The Journal</h1>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-sm">Welcome back to your space.</p>
+</header>
+<!-- Form Area -->
+<form class="flex flex-col gap-lg w-full mt-md">
+<!-- Email Input -->
+<div class="flex flex-col gap-base">
+<label class="font-label-sm text-label-sm text-on-surface-variant ml-base" for="email">Email Address</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border border-surface-variant rounded-DEFAULT py-sm px-md font-body-ui text-body-ui text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-colors" id="email" name="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+</div>
+<!-- Password Input -->
+<div class="flex flex-col gap-base">
+<label class="font-label-sm text-label-sm text-on-surface-variant ml-base" for="password">Password</label>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container-lowest border border-surface-variant rounded-DEFAULT py-sm pl-md pr-[48px] font-body-ui text-body-ui text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-colors" id="password" name="password" placeholder="Enter your password" required="" type="password"/>
+<button class="absolute right-sm text-on-surface-variant hover:text-on-surface transition-colors focus:outline-none flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility">visibility</span>
+</button>
+</div>
+<div class="flex justify-end w-full mt-xs">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Forgot password?</a>
+</div>
+</div>
+<!-- Primary Action -->
+<button class="w-full bg-primary-container text-on-primary rounded-lg py-sm px-md font-label-sm text-label-sm hover:opacity-90 transition-opacity mt-sm flex items-center justify-center h-[48px]" type="submit">
+                Log In
+            </button>
+</form>
+<!-- Divider -->
+<div class="flex items-center gap-md w-full my-sm">
+<div class="flex-1 h-px bg-surface-variant"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">OR</span>
+<div class="flex-1 h-px bg-surface-variant"></div>
+</div>
+<!-- Secondary Actions -->
+<div class="flex flex-col gap-md w-full">
+<button class="w-full bg-surface-container-lowest border border-surface-variant text-on-surface rounded-lg py-sm px-md font-label-sm text-label-sm hover:bg-surface-container transition-colors flex items-center justify-center gap-sm h-[48px]" type="button">
+<svg fill="none" height="18" viewbox="0 0 18 18" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.64 9.20455C17.64 8.56636 17.5827 7.95273 17.4764 7.36364H9V10.845H13.8436C13.635 11.97 13.0009 12.9232 12.0477 13.5614V15.8195H14.9564C16.6582 14.2527 17.64 11.9455 17.64 9.20455Z" fill="#4285F4"></path>
+<path d="M9 18C11.43 18 13.4673 17.1941 14.9564 15.8195L12.0477 13.5614C11.2418 14.1014 10.2109 14.4205 9 14.4205C6.65591 14.4205 4.67182 12.8373 3.96409 10.71H0.957275V13.0418C2.43818 15.9832 5.48182 18 9 18Z" fill="#34A853"></path>
+<path d="M3.96409 10.71C3.78409 10.17 3.68182 9.59318 3.68182 9C3.68182 8.40682 3.78409 7.83 3.96409 7.29V4.95818H0.957275C0.347727 6.17318 0 7.54773 0 9C0 10.4523 0.347727 11.8268 0.957275 13.0418L3.96409 10.71Z" fill="#FBBC05"></path>
+<path d="M9 3.57955C10.3214 3.57955 11.5077 4.03364 12.4405 4.92545L15.0218 2.34409C13.4632 0.891818 11.4259 0 9 0C5.48182 0 2.43818 2.01682 0.957275 4.95818L3.96409 7.29C4.67182 5.16273 6.65591 3.57955 9 3.57955Z" fill="#EA4335"></path>
+</svg>
+                Continue with Google
+            </button>
+</div>
+<!-- Footer -->
+<footer class="mt-auto pt-xl pb-md w-full text-center">
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+                Don't have an account? 
+                <a class="font-label-sm text-label-sm text-primary-container hover:underline ml-base" href="#">Sign up</a>
+</p>
+</footer>
+</main>
+</body></html>
